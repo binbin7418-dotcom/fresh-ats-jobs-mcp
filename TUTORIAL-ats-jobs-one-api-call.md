@@ -37,3 +37,12 @@ RapidAPI BASIC: free, 100 jobs/month. PRO: $19/mo for 3,000 jobs/month, then $0.
 ## Feedback
 
 If a board fails or counts look wrong, open an issue in this repo with the board type (Greenhouse/Lever/Ashby), the board slug, the job count you saw, and the error message. **Never paste your API key.**
+
+
+## Hiring Signals & Public Company Contacts — pilot
+
+Already track a list of employers? Start with one known Greenhouse, Lever or Ashby board. Save the first snapshot as your baseline. Compare the next snapshot by application URL to identify roles you haven't seen before.
+
+Our internal sample paired Stripe’s **Account Executive, AI Sales** listing with a public company sales address. That's a general company contact, not a hiring manager. Other companies returned no public email. An MX check cannot confirm delivery.
+
+For the pilot, tell us your board type and whether you'd like daily changes or a weekly digest in Sheets. Use the existing ATS trial above to test the job feed. The combined workflow is still in testing. Please don't post API keys or private contact lists.

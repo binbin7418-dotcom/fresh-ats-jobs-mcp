@@ -10,4 +10,4 @@ Normalized jobs from Greenhouse, Lever and Ashby in one schema: id, title, compa
 Change `source` to `lever` or `ashby` and `board` to any company slug; the schema stays identical.
 
 ## Pricing
-RapidAPI PRO $19/mo for 1,000 jobs/mo, then $0.01/job; free BASIC to test. Apify: $2 per 1,000 results.
+RapidAPI PRO $19/mo for 3,000 jobs/mo, then $0.01/job; free BASIC to test. Apify: $2 per 1,000 results.

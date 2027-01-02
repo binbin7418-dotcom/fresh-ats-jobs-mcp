@@ -27,7 +27,7 @@ First 3 jobs on that board at sampling time (titles/locations/dates only, from t
 ## Track new postings with two snapshots
 
 1. Call the board once and save the set of `apply_url` values — that first call is your baseline.
-2. Call again later and diff the new `apply_url` set against the baseline: added URLs are new postings, removed URLs are closed ones.
+2. Call again later and diff the normalized `apply_url` set against the baseline (keep the full original URL; strip only known tracking parameters, and do not strip `gh_jid`, which may identify the job). Added URLs are first seen in the later snapshot; removed URLs are no longer listed on that board at that time. Neither proves when a role opened or why it disappeared.
 3. Each snapshot call is billed by the board's full job count at that moment, so pick a small board and a sane interval.
 
 ## Pricing
